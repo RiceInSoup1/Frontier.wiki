@@ -1,1 +1,5 @@
- FRONTIER WIKI
+# FRONTIER WIKI
+
+## 슈미트
+
+### 카드
